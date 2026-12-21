@@ -1,0 +1,6 @@
+discord.py
+flask
+aiohttp
+useragent-changer
+pytz
+python-dotenv
